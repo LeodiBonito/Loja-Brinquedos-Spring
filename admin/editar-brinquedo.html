@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Brinquedo - Administração</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* Estilos específicos para o Formulário Admin (copiados de novo-brinquedo.html) */
+        .form-container {
+            padding: 40px 5%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+        .form-container h1 {
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+        .form-container textarea {
+            min-height: 150px;
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            resize: vertical;
+            font-family: inherit;
+        }
+        /* Destaque para campo somente leitura */
+        .input-group input[readonly] {
+            background-color: #f3f3f3;
+            cursor: not-allowed;
+            color: #6c757d;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="../index.html">Nome da Loja</a>
+        </div>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../catalogo.html">Catálogo de Brinquedos</a>
+            <a href="painel.html">Administração</a>
+            <a href="../login.html" class="btn-login">Sair</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h1>Editar Brinquedo</h1>
+            <form action="/admin/update-brinquedo" method="post" enctype="multipart/form-data">
+                
+                <div class="input-group">
+                    <label for="codigo">CÓDIGO: **(somente leitura)**</label>
+                    <input type="text" id="codigo" name="codigo" value="#A45B-001" readonly required>
+                </div>
+
+                <div class="input-group">
+                    <label for="descricao">DESCRIÇÃO:</label>
+                    <input type="text" id="descricao" name="descricao" value="Boneco Super Herói Articulado com 15 acessórios" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="categoria">CATEGORIA:</label>
+                    <input type="text" id="categoria" name="categoria" value="Ação / Heróis" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="marca">MARCA:</label>
+                    <input type="text" id="marca" name="marca" value="Brinquedos Inc.">
+                </div>
+
+                <div class="input-group">
+                    <label for="valor">VALOR:</label>
+                    <input type="number" step="0.01" id="valor" name="valor" value="129.90" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="imagem">IMAGEM:</label>
+                    <input type="file" id="imagem" name="imagem" accept="image/*">
+                    <small style="color: #6c757d; display: block; margin-top: 5px;">Deixe em branco para manter a imagem atual.</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="detalhes">DETALHES:</label>
+                    <textarea id="detalhes" name="detalhes">Boneco possui 15 pontos de articulação e é feito de material resistente e não-tóxico. Inclui capa removível e arma de luz.</textarea>
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%;">SALVAR EDIÇÃO</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Nome da Loja de Brinquedo. Sobre a equipe.</p>
+    </footer>
+</body>
+</html>

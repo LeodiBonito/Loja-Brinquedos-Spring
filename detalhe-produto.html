@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhe do Brinquedo - Nome da Loja</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Estilos específicos para a página de Detalhes */
+        .product-detail-container {
+            display: flex;
+            gap: 40px;
+            padding: 40px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .product-image {
+            flex: 1;
+        }
+        .product-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .product-info {
+            flex: 2;
+        }
+        .product-info h1 {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 2.5em;
+        }
+        .product-info .price {
+            font-size: 2.2em;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin: 20px 0;
+            display: block;
+        }
+        .product-info .code {
+            color: #6c757d;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+        }
+        .product-info .description-section {
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        .product-info .description-section h2 {
+            font-size: 1.5em;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+        @media (max-width: 768px) {
+            .product-detail-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">Nome da Loja</a>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalogo.html">Catálogo de Brinquedos</a>
+            <a href="admin/painel.html">Administração</a>
+            <a href="login.html" class="btn-login">Login/Cadastro</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="product-detail-container">
+            <div class="product-image">
+                <img src="https://via.placeholder.com/600x600/FF6B81/FFFFFF?text=Imagem+Brinquedo" alt="Imagem do Brinquedo">
+            </div>
+            <div class="product-info">
+                <h1>Boneco de Ação do Super-Herói Voador</h1>
+                <span class="code">Código do Brinquedo: **#A45B-001**</span>
+                <span class="price">R$ 129,90</span>
+                <button class="btn-primary" style="width: 100%; margin-top: 10px;">Adicionar ao Carrinho</button>
+
+                <div class="description-section">
+                    <h2>Detalhes sobre o brinquedo:</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Este boneco possui 15 pontos de articulação e é feito de material resistente e não-tóxico. Idade recomendada: 5 anos ou mais.</p>
+                    <p>Inclui acessórios exclusivos como capa removível e arma de luz. Categoria: Ação / Heróis.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Nome da Loja de Brinquedo. Sobre a equipe.</p>
+    </footer>
+</body>
+</html>

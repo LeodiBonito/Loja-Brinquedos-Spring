@@ -1,0 +1,231 @@
+/* ======================================= */
+/* 1. CONFIGURAÇÕES GLOBAIS E TIPOGRAFIA */
+/* ======================================= */
+:root {
+    /* Cores Principais */
+    --primary-color: #FF6B81; /* Rosa Vibrante (Botões, Títulos) */
+    --secondary-color: #4BCFFA; /* Azul Claro (Destaque, Preços) */
+    --background-light: #F8F9FA; /* Fundo Suave */
+    --text-dark: #333;
+    --card-bg: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-dark);
+    transition: color 0.3s;
+}
+
+/* Botão Padrão */
+.btn-primary {
+    padding: 12px 25px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-primary:hover {
+    background-color: #E65A71;
+    transform: translateY(-1px);
+}
+
+.btn-pequeno {
+    padding: 8px 15px;
+    font-size: 0.9em;
+}
+
+
+/* ======================================= */
+/* 2. LAYOUT: HEADER e FOOTER */
+/* ======================================= */
+header {
+    background-color: var(--card-bg);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+nav a {
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+.btn-login {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin-left: 25px;
+}
+
+.btn-login:hover {
+    background-color: #40A8E3;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #E9ECEF;
+    color: #6c757d;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+/* ======================================= */
+/* 3. ESTILO DE AUTENTICAÇÃO (LOGIN/CADASTRO) */
+/* ======================================= */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 120px); /* Ajusta para descontar o header e footer */
+    padding: 20px;
+}
+
+.auth-card {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.auth-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(75, 207, 250, 0.2);
+}
+
+.switch-form {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.switch-form a {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+
+/* ======================================= */
+/* 4. ESTILO DO CATÁLOGO (PRODUTOS) */
+/* ======================================= */
+.catalogo-container {
+    padding: 40px 5%;
+}
+
+.catalogo-container h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+}
+
+.produtos-grid {
+    display: grid;
+    /* 3 colunas em telas grandes, se ajusta automaticamente */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.produto-card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.produto-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.produto-card .info {
+    padding: 15px;
+    text-align: center;
+}
+
+.produto-card h3 {
+    font-size: 1.2em;
+    color: var(--text-dark);
+    margin: 10px 0 5px;
+}
+
+.produto-card .descricao {
+    font-size: 0.9em;
+    color: #6c757d;
+    margin-bottom: 15px;
+}
+
+.produto-card .preco {
+    display: block;
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin: 10px 0 15px;
+}

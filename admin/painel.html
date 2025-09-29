@@ -3,59 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Administração - Nome da Loja</title>
+    <title>Menu de Administração - Nome da Loja</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
-    <style>
-        /* Estilos específicos para o Painel Admin */
-        .admin-container {
-            padding: 40px 5%;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        .admin-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 30px;
-            border-bottom: 2px solid var(--primary-color);
-            padding-bottom: 10px;
-        }
-        .admin-header h1 {
-            font-size: 2em;
-            color: var(--text-dark);
-            margin: 0;
-        }
-        .product-table {
-            width: 100%;
-            border-collapse: collapse;
-            background-color: var(--card-bg);
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-            border-radius: 8px;
-            overflow: hidden;
-        }
-        .product-table th, .product-table td {
-            padding: 12px 15px;
-            text-align: left;
-            border-bottom: 1px solid #eee;
-        }
-        .product-table th {
-            background-color: var(--background-light);
-            color: var(--primary-color);
-            font-weight: 600;
-        }
-        .product-table tr:hover {
-            background-color: #f7f7f7;
-        }
-        .product-table .controls a {
-            margin-right: 10px;
-            color: var(--secondary-color);
-            font-weight: 500;
-        }
-        .product-table .controls a:last-child {
-            color: var(--primary-color);
-        }
-    </style>
 </head>
 <body>
     <header>
@@ -65,48 +15,24 @@
         <nav>
             <a href="../index.html">Home</a>
             <a href="../catalogo.html">Catálogo de Brinquedos</a>
-            <a href="painel.html">Administração</a>
+            <a href="painel.html">Administração</a> 
             <a href="../login.html" class="btn-login">Sair</a>
         </nav>
     </header>
 
     <main>
-        <div class="admin-container">
-            <div class="admin-header">
-                <h1>Administração de Brinquedos</h1>
-                <a href="novo-brinquedo.html" class="btn-primary">Novo Brinquedo</a>
+        <div class="admin-container" style="text-align: center; max-width: 800px; padding-top: 80px; margin: 0 auto;">
+            <h1 style="color: var(--primary-color); margin-bottom: 50px; font-size: 2.5em;">Área de Administração</h1>
+            <p style="font-size: 1.1em; color: #6c757d; margin-bottom: 50px;">Selecione a área que deseja gerenciar:</p>
+            
+            <div style="display: flex; gap: 30px; justify-content: center;">
+                <a href="listar-brinquedo.html" class="btn-primary" style="padding: 20px 30px; font-size: 1.2em; flex-grow: 1;">
+                    Administrar Brinquedos
+                </a>
+                <a href="painel-usuarios.html" class="btn-primary" style="padding: 20px 30px; font-size: 1.2em; flex-grow: 1; background-color: var(--secondary-color);">
+                    Administrar Usuários
+                </a>
             </div>
-
-            <table class="product-table">
-                <thead>
-                    <tr>
-                        <th>Descrição</th>
-                        <th>Categoria</th>
-                        <th>Valor</th>
-                        <th>Controles</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Descrição do Brinquedo</td>
-                        <td>Categoria 2</td>
-                        <td>R$ 50,00</td>
-                        <td class="controls">
-                            <a href="editar-brinquedo.html?id=1">Editar</a>
-                            <a href="#">Excluir</a>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>Descrição do Brinquedo</td>
-                        <td>Categoria 1</td>
-                        <td>R$ 150,00</td>
-                        <td class="controls">
-                            <a href="editar-brinquedo.html?id=2">Editar</a>
-                            <a href="#">Excluir</a>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
         </div>
     </main>
 

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração de Usuários - Nome da Loja</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* Reutiliza estilos de admin-container e product-table */
+        .admin-container {
+            padding: 40px 5%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+        }
+        .admin-header h1 {
+            font-size: 2em;
+            color: var(--text-dark);
+            margin: 0;
+        }
+        .product-table { /* A classe product-table será usada para a tabela de usuários */
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--card-bg);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .product-table th, .product-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        .product-table th {
+            background-color: var(--background-light);
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        .product-table tr:hover {
+            background-color: #f7f7f7;
+        }
+        .product-table .controls a {
+            margin-right: 10px;
+            color: var(--secondary-color);
+            font-weight: 500;
+        }
+        .product-table .controls a:last-child {
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="../index.html">Nome da Loja</a>
+        </div>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../catalogo.html">Catálogo de Brinquedos</a>
+            <a href="painel.html">Administração</a>
+            <a href="../login.html" class="btn-login">Sair</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="admin-container">
+            <div class="admin-header">
+                <h1>Administração de Usuários</h1>
+                <a href="novo-usuario.html" class="btn-primary">Novo Usuário</a>
+            </div>
+
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>Nome Completo</th>
+                        <th>Username</th>
+                        <th>Admin</th>
+                        <th>Controles</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>João da Silva</td>
+                        <td>joao.silva</td>
+                        <td>NÃO</td>
+                        <td class="controls">
+                            <a href="novo-usuario.html?id=1">Editar</a>
+                            <a href="#">Excluir</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Maria Souza</td>
+                        <td>maria.admin</td>
+                        <td>SIM</td>
+                        <td class="controls">
+                            <a href="novo-usuario.html?id=2">Editar</a>
+                            <a href="#">Excluir</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Nome da Loja de Brinquedo. Sobre a equipe.</p>
+    </footer>
+</body>
+</html>
